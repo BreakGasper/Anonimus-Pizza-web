@@ -2,6 +2,9 @@
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()))
 
+// Necesario para que el teléfono ofrezca instalar la app. No guarda nada: todo va directo a la red.
+self.addEventListener('fetch', () => {})
+
 self.addEventListener('notificationclick', (e) => {
   e.notification.close()
   const id = e.notification.data && e.notification.data.id

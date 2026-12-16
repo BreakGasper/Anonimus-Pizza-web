@@ -239,3 +239,4 @@ label.campo { display: block; margin-bottom: 12px; font-weight: 600; font-size: 
 .ojo { color: var(--suave, #b9b0a6); display: grid; place-items: center; }
 .icono.llena { fill: currentColor; }
 .ins .icono { vertical-align: -.15em; }
+.instalar{margin-top:12px}

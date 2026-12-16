@@ -19,6 +19,7 @@ const esErrorDeArchivo = (e) => /dynamically imported module|Importing a module 
 window.addEventListener('vite:preloadError', (ev) => { ev.preventDefault(); recargarUnaVez() })
 router.onError((err, to) => { if (esErrorDeArchivo(err)) recargarUnaVez(to?.fullPath) })
 
+if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}))
 bloquearZoomTactil()
 cargarMenu() // lee el menú guardado (1 lectura); mientras tanto se usa el último visto o el menú inicial
 createApp(App).use(router).mount('#app')
