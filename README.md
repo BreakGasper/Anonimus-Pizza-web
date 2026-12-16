@@ -9,7 +9,7 @@ App web para hacer **pedidos de pizzas a domicilio**, personalizadas, con entreg
 ## Qué hace
 
 **Para el cliente**
-- Menú de **especialidades**, **paquetes/promos** y **adicionales** (calzones, bebidas), con fotos.
+- Menú de **especialidades**, **paquetes/promos** y **adicionales** (calzones, bebidas, snacks, postres), con fotos.
 - **Arma tu pizza:** elige tamaño e ingredientes tocándolos o arrastrándolos, y ve cómo queda la pizza (vista previa realista con posiciones al azar; solo caen los ingredientes que eliges). También hay "Sorpréndeme".
 - **Ventana flotante de tu pizza (móvil):** mientras eliges ingredientes, una vista pequeña de la pizza armándose te sigue por la página (aparece cuando la pizza principal no se ve). Se puede **arrastrar**, **agrandar/reducir** (con "Ver completa") y **ocultar**, y también puedes **soltar ingredientes sobre ella**. En pantallas grandes la pizza ya queda fija al lado.
 - **Salsa y queso extra con forma de salsa de verdad:** al agregarlos se ven como manchas de contorno **ondulado e irregular** (distinto en cada pizza), no como un círculo perfecto.

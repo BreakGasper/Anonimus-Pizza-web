@@ -66,4 +66,4 @@ export const MENU_INICIAL = [
   ...ADICIONALES.bebidas.map((a) => ({ ...base, id: a.id, tipo: 'adicional', categoria: 'bebidas', nombre: a.nombre, desc: a.desc, precio: a.precio, icono: a.icono })),
 ]
 
-export const TITULOS_CATEGORIA = { calzones: 'Calzones', bebidas: 'Bebidas', otros: 'Otros' }
+export const TITULOS_CATEGORIA = { calzones: 'Calzones', bebidas: 'Bebidas', postres: 'Postres', snacks: 'Snacks', otros: 'Otros' }

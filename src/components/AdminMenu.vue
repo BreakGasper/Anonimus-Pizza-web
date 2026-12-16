@@ -277,7 +277,7 @@ const descuento = computed(() => { const e = ed.value; if (!e || !e.enPromo) ret
             <select v-model="ed.tipo"><option value="especialidad">Especialidad (pizza)</option><option value="paquete">Paquete / promo</option><option value="adicional">Adicional (calzone, bebida…)</option></select>
           </label>
           <label v-if="ed.tipo === 'adicional'" class="campo">Categoría
-            <select v-model="ed.categoria"><option value="calzones">Calzones</option><option value="bebidas">Bebidas</option><option value="otros">Otros</option></select>
+            <select v-model="ed.categoria"><option value="calzones">Calzones</option><option value="bebidas">Bebidas</option><option value="snacks">Snacks</option><option value="postres">Postres</option><option value="otros">Otros</option></select>
           </label>
         </div>
         <p v-if="ed.esNuevo && esPrincipal(ed.tipo) && principales >= MAX_PRINCIPALES" class="error" role="alert">{{ limitePrincipales() }}</p>

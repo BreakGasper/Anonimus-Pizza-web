@@ -102,7 +102,7 @@ export const especialidades = computed(() => visibles.value.filter((i) => i.tipo
 export const paquetes = computed(() => visibles.value.filter((i) => i.tipo === 'paquete'))
 export const adicionales = computed(() => visibles.value.filter((i) => i.tipo === 'adicional'))
 export const secciones = computed(() => {
-  const orden = ['calzones', 'bebidas', 'otros']
+  const orden = ['calzones', 'bebidas', 'snacks', 'postres', 'otros']
   const vistos = new Map()
   adicionales.value.forEach((a) => { const c = orden.includes(a.categoria) ? a.categoria : 'otros'; if (!vistos.has(c)) vistos.set(c, []); vistos.get(c).push(a) })
   return orden.filter((c) => vistos.has(c)).map((c) => ({ categoria: c, lista: vistos.get(c) }))
