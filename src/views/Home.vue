@@ -1,4 +1,5 @@
 <script setup>
+import BotonInstalar from '../components/BotonInstalar.vue'
 import Logo from '../components/Logo.vue'
 import Icono from '../components/Icono.vue'
 import { iconoProducto } from '../utils/iconos.js'
@@ -17,6 +18,7 @@ import { favoritas, enPromocion, precioFinal, hayPromo, fotoDe, rutaDe } from '.
         <router-link to="/arma" class="btn">Arma tu pizza</router-link>
         <router-link to="/especialidades" class="btn claro">Ver el menú</router-link>
       </div>
+      <BotonInstalar />
     </div>
     <img :src="imgBase" alt="" class="hero-pizza" width="420" height="420" />
   </section>

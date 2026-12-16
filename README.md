@@ -146,3 +146,7 @@ Cada push a `main` ejecuta `.github/workflows/firebase-hosting.yml`: instala, co
 
 - Verificado con emulador y pruebas automáticas; el acceso con Google de clientes, la subida de fotos con la cámara de un teléfono real y el bloqueo de zoom en iOS Safari conviene probarlos en el proyecto real.
 - Revisa en la consola de Firebase los límites vigentes de Authentication y la cuota de Firestore de tu plan.
+
+## Instalar como app (clientes)
+
+La tienda es una PWA: en Android (Chrome) aparece el botón **Instalar la app** en el inicio y se agrega como app a la pantalla de inicio; en iPhone se explica el paso desde Safari (Compartir → Agregar a pantalla de inicio). El panel `/admin` tiene su propio manifiesto y se instala aparte. No es un APK de Play Store.

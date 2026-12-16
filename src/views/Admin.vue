@@ -111,7 +111,7 @@ function escuchar() {
 onMounted(() => {
   mqMovil?.addEventListener('change', alCambiarMovil)
   // Manifiesto solo del panel: al agregarlo a la pantalla de inicio se abre /admin (no la tienda).
-  enlaceManifiesto = document.createElement('link'); enlaceManifiesto.rel = 'manifest'; enlaceManifiesto.href = '/admin.webmanifest'; document.head.appendChild(enlaceManifiesto)
+  enlaceManifiesto = document.getElementById('manifiesto'); if (enlaceManifiesto) enlaceManifiesto.href = '/admin.webmanifest'
   navigator.serviceWorker?.addEventListener('message', enMensaje)
   document.addEventListener('visibilitychange', alVisible)
   if (avisosActivos.value) { registrarSW(); mantenerPantalla() }
@@ -200,7 +200,7 @@ async function notificar(p) {
 }
 function enMensaje(ev) { if (ev.data?.tipo === 'abrir-pedido') { idPendiente = ev.data.id; abrirPedidoPendiente() } }
 function alVisible() { if (document.visibilityState === 'visible') mantenerPantalla() }
-function quitarAvisos() { enlaceManifiesto?.remove(); navigator.serviceWorker?.removeEventListener('message', enMensaje); document.removeEventListener('visibilitychange', alVisible); soltarPantalla() }
+function quitarAvisos() { if (enlaceManifiesto) enlaceManifiesto.href = '/manifest.webmanifest'; navigator.serviceWorker?.removeEventListener('message', enMensaje); document.removeEventListener('visibilitychange', alVisible); soltarPantalla() }
 
 /* ---------- Abrir un pedido concreto (al tocar la notificación: /admin?pedido=ID) ---------- */
 const route = useRoute()
